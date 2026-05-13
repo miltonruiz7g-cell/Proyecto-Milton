@@ -1,0 +1,21 @@
+.principal {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-top: -250px; 
+    position: relative; 
+}   
+
+.foto{
+    height: 900%;
+    width: 689px;
+    margin-left:5%;
+    margin-right: 5%;
+    
+}
+
+
+
+
